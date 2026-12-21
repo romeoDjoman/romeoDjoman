@@ -1,40 +1,23 @@
 # Roméo DJOMAN
 
-### Bioinformatique · Données biologiques · Génomique végétale
+**Bioinformatique végétale · Génomique · Analyse de données biologiques**
 
-Biologiste diplômé d’AgroParisTech et concepteur développeur d’applications certifié. Je travaille à l’interface entre biologie végétale, analyse de données et développement logiciel : préparation de données, analyses sous R, scripts Python/Bash, SQL, documentation et reproductibilité.
+Biologiste diplômé d’AgroParisTech et développeur d’applications certifié. J’ai analysé des essais de phytopathologie sous R à l’INRAE, travaillé sur le génotypage SNP et les analyses GWAS/QTL chez HM.CLAUSE, et développé des traitements de données en Python et SQL chez MKG Consulting.
 
-Mes expériences comprennent la génomique végétale (GWAS et cartographie QTL), l’analyse de données expérimentales sous R/RStudio, la microbiologie avec exigences BPL, ainsi que le développement d’API et de traitements de données avec Python, SQL et Git.
+## Deux projets à voir
 
-## Travaux en cours
+### 1. [Cacaoyer : réponse des feuilles au déficit hydrique](https://github.com/romeoDjoman/cacao-drought-rnaseq)
 
-Ce GitHub rassemble progressivement des travaux personnels destinés à consolider et démontrer mes compétences en bioinformatique : analyse de données de séquençage, génomique végétale, scripts reproductibles, gestion de données biologiques et visualisation de résultats.
+**Projet RNA-seq en cours.** J’ai vérifié sous Linux la correspondance entre **6 échantillons foliaires et leurs identifiants NCBI SRA** : trois réplicats par condition (plants arrosés ou privés d’arrosage), tous prélevés à **5 h**. Prochaine étape : contrôler la qualité des lectures brutes avant de comparer l’expression des gènes.
 
-### Projet mis en avant — [Réponse transcriptomique du cacaoyer au déficit hydrique](https://github.com/romeoDjoman/cacao-drought-rnaseq)
+### 2. [FastQ Explorer : contrôle qualité de lectures NGS](https://github.com/romeoDjoman/pipeline-fastq-explorer)
 
-Réanalyse de données RNA-seq publiques du *Cacao Gene Atlas* afin de comparer l’expression génique de feuilles de *Theobroma cacao* entre plants arrosés et plants soumis à un déficit hydrique.
-
-- Données : comptages RNA-seq, trois réplicats biologiques par condition
-- Démarche : vérification des métadonnées, préparation de la matrice de comptages, comparaison des profils d’expression et interprétation biologique
-- Objectif : produire des tableaux, figures et analyses documentées et reproductibles dans un contexte de biologie végétale
-
-D’autres projets sont en cours de structuration autour de l’analyse RNA-seq, du contrôle qualité de données NGS, de la génomique des populations et de l’automatisation de traitements en Python, R et Bash.
+Pipeline Bash et R pour automatiser le contrôle qualité de fichiers FASTQ. Ce dépôt présente le traitement des lectures ; le projet cacaoyer part, lui, d’une question biologique.
 
 ## Compétences mobilisées
 
-- **Analyse de données biologiques :** R, RStudio, statistiques descriptives, ANOVA, régressions et modélisation de cinétiques
-- **Génomique végétale :** phénotypage et génotypage, GWAS, cartographie QTL, PLINK ; connaissance des formats FASTA et VCF
-- **Bioinformatique :** BLAST, recherche de séquences et d’annotations dans NCBI et Ensembl ; analyse de jeux de données RNA-seq en cours d’approfondissement
-- **Développement et données :** Python, SQL relationnel / SQL Server, API REST, Java, Angular, Git
-- **Environnement de calcul :** Linux/Bash, expressions régulières, traitement de fichiers tabulaires, scripts Bash
-- **Qualité scientifique :** traçabilité BPL, documentation, contrôles de cohérence et principes FAIR
+- **Analyse et génomique végétale :** R, statistiques appliquées aux essais, génotypage SNP, GWAS, cartographie QTL, PLINK.
+- **Données et automatisation :** Python, SQL, Linux/Bash, Git, API REST et contrôle de cohérence des données.
+- **Séquences et documentation :** BLAST, FASTA et VCF, traçabilité et reproductibilité. Analyse RNA-seq en cours d’approfondissement.
 
-## Autres travaux
-
-- [Exercices de bioinformatique en Python — Rosalind](https://github.com/romeoDjoman/python-bioinformatics-rosalind) : scripts Python pour résoudre des problèmes de séquences biologiques.
-- Travaux antérieurs en génomique végétale : étude de données de génotypage et de phénotypage pour l’analyse de la résistance de la mâche, avec GWAS et QTL sous R et PLINK.
-
-## Contact
-
-- [LinkedIn](https://www.linkedin.com/in/romeodjoman)
-- [Email](mailto:romeo.djoman@outlook.fr)
+[Exercices de bioinformatique en Python (Rosalind)](https://github.com/romeoDjoman/python-bioinformatics-rosalind) · [LinkedIn](https://www.linkedin.com/in/romeodjoman) · [Email](mailto:romeo.djoman@outlook.fr)
