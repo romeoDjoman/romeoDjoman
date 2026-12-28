@@ -1,10 +1,10 @@
 # Roméo DJOMAN
 
-**Bioinformaticien junior · Ingénierie des données de santé · Développement logiciel**
+J’ai étudié la biologie à AgroParisTech et à l’Université Paris-Saclay, puis j’ai complété mon parcours par une certification de concepteur développeur d’applications.
 
-Je souhaite concevoir des pipelines d’analyse NGS et des logiciels pour les équipes de recherche en santé et dans l’industrie pharmaceutique. Ce qui m’intéresse particulièrement, c’est de rendre les analyses reproductibles pour qu’une équipe puisse les reprendre sur de nouveaux jeux de données.
+Ce qui me passionne en bioinformatique, c’est de partir d’une question de biologie et d’écrire le code qui me permet de l’explorer à partir de données réelles.
 
-Biologiste diplômé d’AgroParisTech et concepteur développeur d’applications certifié, j’ai développé des traitements de données en **Python et SQL** chez MKG Consulting. Aujourd’hui, j’utilise **Linux, Bash, Python et R** dans mes projets de bioinformatique. En oncologie, j’ai vérifié les métadonnées de 16 échantillons RNA-seq pour préparer l’étude de la réponse de cellules de cancer du sein triple négatif à deux traitements.
+Chaque semaine, je fais avancer mes projets et je documente ici mes choix, les difficultés rencontrées et les solutions que j’ai testées. En ce moment, je prépare deux analyses RNA-seq pour étudier comment l’expression des gènes varie dans des cellules de cancer du sein triple négatif exposées à différents traitements et dans des feuilles de cacaoyer soumises à un déficit hydrique.
 
 [LinkedIn](https://www.linkedin.com/in/romeodjoman) · [Me contacter](mailto:romeo.djoman@outlook.fr)
 
