@@ -2,7 +2,7 @@
 
 **Bioinformaticien junior · Génomique végétale et humaine · Développement logiciel scientifique**
 
-Biologiste diplômé d’AgroParisTech et concepteur développeur d’applications certifié, je travaille sur deux questions complémentaires. Comment vérifier que les données répondent à une question biologique ? Comment rendre ces vérifications reproductibles ?
+Biologiste diplômé d’AgroParisTech et concepteur développeur d’applications certifié, je développe des outils pour vérifier, analyser et suivre des données biologiques, de l’échantillon aux fichiers de séquençage.
 
 À l’INRAE, j’ai modélisé sous R des cinétiques d’inhibition en phytopathologie. Chez HM.CLAUSE, j’ai étudié la résistance génétique de la mâche par des analyses GWAS et QTL avec R et PLINK. Chez MKG Consulting, j’ai développé des traitements de données en Python et SQL.
 
@@ -12,57 +12,50 @@ Biologiste diplômé d’AgroParisTech et concepteur développeur d’applicatio
 
 ### [Cancer du sein triple négatif · Réponse au paclitaxel et à l’afatinib](https://github.com/romeoDjoman/tnbc-drug-response-rnaseq)
 
-Que change l’ajout d’afatinib au paclitaxel dans les cellules MDA-MB-231 ? En examinant les métadonnées de GSE199779, j’ai obtenu **34 champs pour 28 colonnes**. Des virgules figuraient à l’intérieur de valeurs entre guillemets. Avec le module `csv` de Python, j’ai pu lire correctement les 16 enregistrements et vérifier la répartition des échantillons entre les quatre traitements.
+**Bioinformatique en oncologie · Python · Bash · NCBI SRA**
 
-- **Domaine métier** — Bioinformatique en oncologie · Analyse de données transcriptomiques
-- **Compétences mobilisées** — Python, Bash, lecture de fichiers CSV, contrôle des identifiants SRA et BioSample, vérification du plan expérimental
+Pour préparer la comparaison entre le paclitaxel seul et son association avec l’afatinib, j’ai vérifié les métadonnées de **16 échantillons de la lignée MDA-MB-231**. Un découpage par virgule produisait 34 champs au lieu de 28. Avec le module `csv` de Python, j’ai pu lire les valeurs entre guillemets et confirmer la présence de quatre échantillons par condition.
 
 ### [Cacaoyer · Réponse des feuilles au déficit hydrique](https://github.com/romeoDjoman/cacao-drought-rnaseq)
 
-Pour comparer des feuilles prélevées au même moment, j’ai sélectionné dans le *Cacao Gene Atlas* **six échantillons prélevés à 5 h**, trois par condition. J’ai relié chaque échantillon à son identifiant de séquençage et vérifié son appartenance au groupe arrosé ou privé d’arrosage.
+**Génomique végétale · Linux · Bash · awk**
 
-- **Domaine métier** — Bioinformatique végétale · Recherche agronomique
-- **Compétences mobilisées** — Linux, Bash, `awk`, expressions régulières, filtrage des métadonnées NCBI SRA, traçabilité des échantillons
+J’ai sélectionné dans le *Cacao Gene Atlas* **six échantillons de feuilles prélevées à 5 h**, trois sur des plants arrosés et trois sur des plants privés d’arrosage. À l’aide d’expressions régulières, j’ai filtré les métadonnées du NCBI et relié chaque échantillon à son identifiant de séquençage SRA.
 
-Pour ces deux études, j’ai vérifié les métadonnées. Le contrôle qualité des lectures et l’analyse d’expression différentielle restent à réaliser.
-
-## Outils d’analyse de séquences
-
-### [FastQ Explorer · Distribution des longueurs de lectures](https://github.com/romeoDjoman/pipeline-fastq-explorer)
-
-J’ai automatisé le comptage des lectures et l’extraction de leurs longueurs à partir d’un fichier FASTQ non compressé. Le script R utilise le tableau CSV obtenu pour produire un histogramme.
-
-- **Domaine métier** — Bioinformatique NGS · Analyse exploratoire des données de séquençage
-- **Compétences mobilisées** — Bash, `awk`, format FASTQ, export CSV, R, visualisation avec ggplot2
-
-### [FASTA Analyzer · Vérification de séquences d’ADN](https://github.com/romeoDjoman/fasta-analyzer)
-
-J’ai développé un outil qui calcule la longueur et le pourcentage de GC de chaque séquence. Sur quatre séquences de test, il signale les trois caractères inattendus introduits dans l’une d’elles.
-
-- **Domaine métier** — Développement logiciel bioinformatique · Qualité des données génomiques
-- **Compétences mobilisées** — Python, lecture de fichiers FASTA, validation des entrées, calcul d’indicateurs et tests sur données d’exemple
-
-### [Rosalind · Exercices de programmation en Python](https://github.com/romeoDjoman/python-bioinformatics-rosalind)
-
-Je résous des problèmes d’algorithmique sur des séquences biologiques. Pour comparer leur teneur en GC, j’ai écrit une fonction qui associe chaque identifiant FASTA à sa séquence, même lorsque celle-ci occupe plusieurs lignes.
-
-- **Domaine métier** — Bioinformatique · Algorithmique des séquences
-- **Compétences mobilisées** — Python, fonctions, dictionnaires, lecture ligne par ligne et comptage de nucléotides
+Dans les deux études, la vérification des métadonnées est terminée. Les prochaines étapes sont le contrôle qualité des lectures et l’analyse d’expression différentielle.
 
 ## Applications scientifiques et gestion de données
 
 ### [GenoTrack-LIMS · Traçabilité des échantillons de laboratoire](https://github.com/romeoDjoman/genotrack-lims-api)
 
-L’API permet de remonter d’un échantillon dérivé à son échantillon d’origine, par exemple d’un extrait d’ADN à la feuille prélevée. Un journal d’audit conserve l’historique des opérations.
+**Informatique de laboratoire · Java · Spring Boot · PostgreSQL**
 
-- **Domaine métier** — Informatique de laboratoire (LIMS) · Ingénierie des données biologiques
-- **Compétences mobilisées** — Java, Spring Boot, PostgreSQL, modélisation des relations entre échantillons, journalisation avec Spring Data JPA
+Pour suivre l’origine d’un échantillon, j’ai modélisé les relations entre les prélèvements et leurs dérivés. L’API permet ainsi de remonter **d’un extrait d’ADN à la feuille prélevée**. Un journal d’audit conserve l’historique des opérations avec Spring Data JPA.
 
 ### [PhytoMarker-DB · Recherche de plantes et suivi des généalogies](https://github.com/romeoDjoman/phytomarker-db-back)
 
-L’API permet de rechercher des plantes en combinant plusieurs critères et de reconstituer la généalogie d’une plante à partir de son identifiant.
+**Sélection végétale · API REST · Java · Spring Boot · PostgreSQL**
 
-- **Domaine métier** — Développement logiciel scientifique · Gestion des données de sélection végétale
-- **Compétences mobilisées** — Java, Spring Boot, API REST, PostgreSQL, requêtes multicritères avec JPA et représentation des liens de parenté
+J’ai développé une API qui permet de **rechercher des plantes selon plusieurs critères** et de reconstituer leur généalogie. Les spécifications JPA permettent de combiner les filtres choisis par l’utilisateur dans une même requête.
+
+## Outils d’analyse de séquences
+
+### [FastQ Explorer · Distribution des longueurs de lectures](https://github.com/romeoDjoman/pipeline-fastq-explorer)
+
+**Analyse exploratoire de données NGS · Bash · awk · R · ggplot2**
+
+J’ai automatisé le comptage des lectures et l’extraction de leurs longueurs dans un fichier FASTQ non compressé. À partir du tableau CSV obtenu, un script R génère **un histogramme de la distribution des longueurs**.
+
+### [FASTA Analyzer · Vérification de séquences d’ADN](https://github.com/romeoDjoman/fasta-analyzer)
+
+**Développement logiciel bioinformatique · Python · Format FASTA**
+
+J’ai créé un outil qui calcule la longueur et la teneur en GC de chaque séquence d’ADN et signale les caractères inattendus. Pour tester ce contrôle, j’ai introduit trois caractères invalides dans une séquence parmi quatre. **L’outil a signalé les trois anomalies.**
+
+### [Rosalind · Exercices de programmation en Python](https://github.com/romeoDjoman/python-bioinformatics-rosalind)
+
+**Algorithmique des séquences · Python · Dictionnaires et traitement de chaînes**
+
+Dans mes solutions aux exercices Rosalind, j’ai notamment écrit une fonction qui lit un fichier FASTA ligne par ligne et regroupe les fragments de chaque séquence sous son identifiant. Je peux ainsi comparer la teneur en GC de séquences réparties sur plusieurs lignes.
 
 _Dernière mise à jour le 28 décembre 2026._
