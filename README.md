@@ -1,10 +1,10 @@
 # Roméo DJOMAN
 
-**Bioinformaticien junior · Génomique végétale et humaine · Développement logiciel scientifique**
+**Bioinformaticien junior · Ingénierie des données de santé · Développement logiciel**
 
-Biologiste diplômé d’AgroParisTech et concepteur développeur d’applications certifié, je développe des outils pour vérifier, analyser et suivre des données biologiques, de l’échantillon aux fichiers de séquençage.
+Je souhaite concevoir des pipelines d’analyse NGS et des logiciels pour les équipes de recherche en santé et dans l’industrie pharmaceutique. Ce qui m’intéresse particulièrement, c’est de rendre les analyses reproductibles pour qu’une équipe puisse les reprendre sur de nouveaux jeux de données.
 
-À l’INRAE, j’ai modélisé sous R des cinétiques d’inhibition en phytopathologie. Chez HM.CLAUSE, j’ai étudié la résistance génétique de la mâche par des analyses GWAS et QTL avec R et PLINK. Chez MKG Consulting, j’ai développé des traitements de données en Python et SQL.
+Biologiste diplômé d’AgroParisTech et concepteur développeur d’applications certifié, j’ai développé des traitements de données en **Python et SQL** chez MKG Consulting. Aujourd’hui, j’utilise **Linux, Bash, Python et R** dans mes projets de bioinformatique. En oncologie, j’ai vérifié les métadonnées de 16 échantillons RNA-seq pour préparer l’étude de la réponse de cellules de cancer du sein triple négatif à deux traitements.
 
 [LinkedIn](https://www.linkedin.com/in/romeodjoman) · [Me contacter](mailto:romeo.djoman@outlook.fr)
 
